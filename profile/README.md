@@ -1,4 +1,4 @@
-### professor forward
+<p align="center"><a href="https://aforward.github.io"><img src="banner.svg" width="100%" alt="A tangled scribble that unwinds into one straight line. professor forward: complex is easy, simple is hard, but worthwhile."></a></p>
 
 I'm andrew. I teach part-time at the **University of Ottawa**, in software engineering and computer science, and have done so for 10 years. Mainly in English, with some French.
 
@@ -12,6 +12,12 @@ This is where my course work lives: class repos, labs and team projects.
 - Programming languages
 - Machine learning
 
+**Starter repos**
+- [csi3540_git_intro](https://github.com/professor-forward/csi3540_git_intro): a first look at Git
+- [samplephp](https://github.com/professor-forward/samplephp): a do-nothing PHP site to check your setup works
+- [phpapp](https://github.com/professor-forward/phpapp): a sample PHP app that talks to Postgres
+- [csi2532_playground](https://github.com/professor-forward/csi2532_playground): a databases playground
+
 **Education & credentials**
 - **PhD, Computer Science**, Ottawa-Carleton Institute for Computer Science (OCICS): software modeling
 - **MSc, Computer Science**, OCICS: software documentation
@@ -23,6 +29,6 @@ This is where my course work lives: class repos, labs and team projects.
 
 Earlier on, I helped build the first versions of **Umple**, a model-oriented programming language.
 
-[a4word.com](https://a4word.com) · [anunknown.dev](https://anunknown.dev) · [github.com/aforward](https://github.com/aforward) · [LinkedIn](https://www.linkedin.com/in/aforward)
+[aforward.github.io](https://aforward.github.io) · [a4word.com](https://a4word.com) · [anunknown.dev](https://anunknown.dev) · [github.com/aforward](https://github.com/aforward) · [LinkedIn](https://www.linkedin.com/in/aforward)
 
 andrew
