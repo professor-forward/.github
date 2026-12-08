@@ -1,4 +1,4 @@
-<p align="center"><a href="https://aforward.github.io"><img src="banner.svg" width="100%" alt="A tangled scribble that unwinds into one straight line. professor forward: complex is easy, simple is hard, but worthwhile."></a></p>
+<p align="center"><a href="https://professor-forward.github.io"><img src="banner.svg" width="100%" alt="A tangled scribble that unwinds into one straight line. professor forward: complex is easy, simple is hard, but worthwhile."></a></p>
 
 I'm andrew. I teach part-time at the **University of Ottawa**, in software engineering and computer science, and have done so for 10 years. Mainly in English, with some French.
 
@@ -67,6 +67,6 @@ Mostly on software modeling, Umple and documentation, written with Timothy Lethb
 
 Earlier on, I helped build the first versions of **Umple**, a model-oriented programming language.
 
-[aforward.github.io](https://aforward.github.io) · [a4word.com](https://a4word.com) · [anunknown.dev](https://anunknown.dev) · [github.com/aforward](https://github.com/aforward) · [LinkedIn](https://www.linkedin.com/in/aforward)
+[professor-forward.github.io](https://professor-forward.github.io) · [aforward.github.io](https://aforward.github.io) · [a4word.com](https://a4word.com) · [anunknown.dev](https://anunknown.dev) · [github.com/aforward](https://github.com/aforward) · [LinkedIn](https://www.linkedin.com/in/aforward)
 
 andrew
