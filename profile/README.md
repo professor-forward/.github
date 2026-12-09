@@ -41,9 +41,9 @@ Mostly on software modeling, Umple and documentation, written with Timothy Lethb
 <details>
 <summary>Journal articles (4)</summary>
 
-- [Umple: Model-driven development for open source and education](https://doi.org/10.1016/j.scico.2021.102665). Science of Computer Programming (Journal), 2021
+- [Umple: Model-driven development for open source and education](https://doi.org/10.1016/j.scico.2021.102665). Science of Computer Programming, 2021
 - [The evolution of software design practices over a decade: A long term study of practitioners](https://doi.org/10.5381/jot.2021.20.2.a1). Journal of Object Technology, 2021
-- [Model-driven rapid prototyping with Umple](https://doi.org/10.1002/spe.1155). Software: Practice and Experience, 2012
+- [Model-driven rapid prototyping with Umple](https://doi.org/10.1002/spe.1155). Software: Practice and Experience, 2011
 - [How Software Engineers Use Documentation: The State of the Practice](https://doi.org/10.1109/ms.2003.1241364). IEEE Software, 2003
 
 </details>
@@ -51,13 +51,13 @@ Mostly on software modeling, Umple and documentation, written with Timothy Lethb
 <details>
 <summary>Conference papers (17)</summary>
 
-- [A Decade of Software Design and Modeling: A Survey to Uncover Trends of the Practice](https://doi.org/10.1145/3239372.3239389). Model Driven Engineering, 2018
+- [A Decade of Software Design and Modeling: A Survey to Uncover Trends of the Practice](https://doi.org/10.1145/3239372.3239389). MODELS, 2018
 - [Specifying Trace Directives for UML Attributes and State Machines](https://doi.org/10.5220/0004711500790086). Modelsward, 2014
 - [Investigation And Evaluation Of UML Action Languages](https://doi.org/10.5220/0004699902640273). Modelsward, 2014
-- [Improving code generation for associations: enforcing multiplicity constraints and ensuring referential integrity](https://doi.org/10.1007/978-3-319-00948-3_9). Software Engineering Research, Management and Applications, 2014
 - [Enhanced code generation from UML composite state machines](https://doi.org/10.5220/0004699602350245). Modelsward, 2014
 - [A test-driven approach for developing software languages](https://doi.org/10.5220/0004699502250234). Modelsward, 2014
 - [A Novel Approach to Versioning and Merging Model and Code Uniformly](https://doi.org/10.5220/0004699802540263). Modelsward, 2014
+- [Improving code generation for associations: enforcing multiplicity constraints and ensuring referential integrity](https://doi.org/10.1007/978-3-319-00948-3_9). SERA, 2013
 - [Exploring a model-oriented and executable syntax for UML attributes](https://doi.org/10.1007/978-3-319-00948-3_3). SERA, 2013
 - [Model oriented programming: an empirical study of comprehension](https://scholar.google.com.sg/citations?view_op=view_citation&hl=en&user=0PWZ8YMAAAAJ&sortby=pubdate&citation_for_view=0PWZ8YMAAAAJ:hqOjcs7Dif8C). CASCON, 2012 (Winner of the Best Student Paper award at CASCON 2012)
 - [Teaching UML Using Umple: Applying Model-Oriented Programming in the Classroom](https://doi.org/10.1109/cseet.2011.5876118). CSEE&T, 2011
@@ -74,9 +74,9 @@ Mostly on software modeling, Umple and documentation, written with Timothy Lethb
 <details>
 <summary>Workshop papers (3)</summary>
 
-- [UmpleRun: a Dynamic Analysis Tool for Textually Modeled State Machines using Umple](https://scholar.google.com.sg/citations?view_op=view_citation&hl=en&user=0PWZ8YMAAAAJ&sortby=pubdate&citation_for_view=0PWZ8YMAAAAJ:_kc_bZDykSQC). EXE@ MoDELS, 2015
-- [Perceptions of software modeling: a survey of software practitioners](https://scholar.google.com.sg/citations?view_op=view_citation&hl=en&user=0PWZ8YMAAAAJ&sortby=pubdate&citation_for_view=0PWZ8YMAAAAJ:IjCSPb-OGe4C). MDD, 2010
-- [Problems and opportunities for model-centric versus code-centric software development: a survey of software professionals](https://doi.org/10.1145/1370731.1370738). ICSE, 2008
+- [UmpleRun: a Dynamic Analysis Tool for Textually Modeled State Machines using Umple](https://scholar.google.com.sg/citations?view_op=view_citation&hl=en&user=0PWZ8YMAAAAJ&sortby=pubdate&citation_for_view=0PWZ8YMAAAAJ:_kc_bZDykSQC). EXE workshop at MODELS, 2015
+- [Perceptions of software modeling: a survey of software practitioners](https://scholar.google.com.sg/citations?view_op=view_citation&hl=en&user=0PWZ8YMAAAAJ&sortby=pubdate&citation_for_view=0PWZ8YMAAAAJ:IjCSPb-OGe4C). C2M:EEMDD workshop, 2010
+- [Problems and opportunities for model-centric versus code-centric software development: a survey of software professionals](https://doi.org/10.1145/1370731.1370738). MiSE workshop at ICSE, 2008
 
 </details>
 
