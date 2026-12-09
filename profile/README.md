@@ -30,7 +30,7 @@ This is where my course work lives: class repos, labs and team projects.
 - **Certificate in Machine Learning**, Cornell University
 - **P.Eng.**, Professional Engineers Ontario
 
-**Research:** PhD student in the Cruise Lab with Timothy Lethbridge (2006 to 2010), working on Umple. Then a short post-doc with the same group, getting Umple ready for continued development: the dev pipeline, CI/CD, automated tools and infrastructure as code. Best Student Paper at CASCON 2012.
+**Research:** PhD student in the Cruise Lab with Timothy Lethbridge (2006 to 2010), working on Umple. Then a short post-doc with the same group in 2011, getting Umple ready for continued development: the dev pipeline, CI/CD, automated tools and infrastructure as code. Best Student Paper at CASCON 2012.
 
 **Publications**
 
