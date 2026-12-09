@@ -15,7 +15,7 @@ This is where my course work lives: class repos, labs and team projects.
 - SEG 3X03: Software Quality Assurance (EN/FR)
 - SEG 4105: Software Project Management (EN)
 - CST 3106: Internet Architecture and Web Development (course development, Algonquin College)
-- Machine learning
+- CSI 4145: Machine Learning
 
 **Starter repos**
 - [csi3540_git_intro](https://github.com/professor-forward/csi3540_git_intro): a first look at Git
